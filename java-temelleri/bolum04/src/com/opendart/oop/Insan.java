@@ -1,0 +1,25 @@
+package com.opendart.oop;
+
+public class Insan
+{   //baslangic scope
+
+    //access modifiers (public, protected, default, private) dataType degiskenAdi
+    //NOT: Videoda bu satirda "finally" de yaziyor; erisim belirleyicisi degildir.
+    //     Dorduncu erisim duzeyi default (package-private) olandir.
+    //String degiskenlerde alfanumerik degerler saklanir
+    public String adi = "ibrahim123";
+    public String soyadi = null;
+    //tam sayisal 2,1372837
+    public int yas = 0;   //videonun sonunda bir an "boy" yaziliyor, sonraki bolumlerde "yas" kullaniliyor
+    //kesirli ifadelerde verileri saklamak icin
+    public double maas = 0.0;
+    //true ya da false seklinde deger alir
+    public boolean cinsiyet;
+
+    //metotlar 2'ye ayrilir: deger donduren ve deger dondurmeyen metotlar
+    //access modifiers donusTipi metodAdi() { }
+    public void uyu()
+    {
+        System.out.println("uyuyor");
+    }
+}   //bitis scope

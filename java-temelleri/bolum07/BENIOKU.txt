@@ -1,0 +1,3 @@
+Bolum 07 - Kalitim (extends)
+Calistir: com.opendart.oop.Test
+Bolum sonundaki alistirmanin (Anne, Baba, Cocuk mesajlari) cozumu: alistirmalar.md

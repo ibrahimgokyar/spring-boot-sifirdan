@@ -1,0 +1,4 @@
+Bolum 12 - Abstract class mi interface mi
+Calistir: com.opendart.oop.abstracts.AbstractTest  (beklenen: 925000.0)
+Videoda GenelMudur bir an "implements ICalisan" olarak yeniden yaziliyor; burada iki yapi yan yana duruyor,
+GenelMudur abstract sinif ornegi olarak birakildi.

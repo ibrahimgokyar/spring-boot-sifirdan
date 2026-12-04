@@ -1,0 +1,2 @@
+Bolum 11 - Abstract class
+Calisan soyut sinifi; GenelMudur (400000) ve Mudur (300000) maasinizNedir metodunu dolduruyor.

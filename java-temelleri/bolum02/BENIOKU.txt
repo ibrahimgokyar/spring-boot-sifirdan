@@ -1,0 +1,3 @@
+Bolum 02 - Degiskenler ve veri tipleri
+Insan sinifina String, int, double ve boolean degiskenler ekleniyor.
+Videodaki duzeltme: erisim belirleyiciler public, protected, default (package-private) ve private'tir; "finally" degildir.

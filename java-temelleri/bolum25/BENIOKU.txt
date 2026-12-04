@@ -1,0 +1,2 @@
+Bolum 25 - for-each
+Calistir: com.opendart.oop.collections.ArrayListTest (beklenen toplam: 190000.0 TL)

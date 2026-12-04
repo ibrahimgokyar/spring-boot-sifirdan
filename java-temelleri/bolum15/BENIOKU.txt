@@ -1,0 +1,2 @@
+Bolum 15 - Parametreli constructor ve this
+Calistir: com.opendart.oop.Test

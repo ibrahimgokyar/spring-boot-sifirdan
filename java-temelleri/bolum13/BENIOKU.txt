@@ -1,0 +1,4 @@
+Bolum 13 - Method overloading
+Videoda once ikiSayiyiTopla / ucSayiyiTopla / dortSayiyiTopla adli metotlar yaziliyor, sonra hepsi "topla" adina cevriliyor.
+Dizi parametreli topla metodunun govdesi "EK" sayilmali: videoda fikir anlatiliyor, govde for dongusu bolumunde (19-20) isleniyor.
+Calistir: com.opendart.oop.Test

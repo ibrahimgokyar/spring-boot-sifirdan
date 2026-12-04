@@ -1,0 +1,2 @@
+Bolum 03 - Metot tanimlama ve new ile nesne
+Calistir: com.opendart.oop.Test

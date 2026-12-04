@@ -1,0 +1,3 @@
+Bolum 14 - Constructor, heap ve stack
+Insan sinifina bos ve iki parametreli constructor eklendi.
+Calistir: com.opendart.oop.Test (new Insan() satirina breakpoint koyup F5 ile constructor'a girin)

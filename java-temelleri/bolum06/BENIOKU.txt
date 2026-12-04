@@ -1,0 +1,3 @@
+Bolum 06 - if / else if / else
+Calistir: com.opendart.oop.Test (yasiniz degerini degistirip debug ile izleyin)
+Alistirma (yasi parametre alip String mesaj donduren metot) cozumu: alistirmalar.md

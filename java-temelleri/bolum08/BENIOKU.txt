@@ -1,0 +1,2 @@
+Bolum 08 - Interface olusturmak
+com.opendart.oop.interfaces.IOzellik eklendi (govdesiz oku metodu).

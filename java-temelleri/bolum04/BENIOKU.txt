@@ -1,0 +1,2 @@
+Bolum 04 - Eclipse'te debug
+Calistir (Debug As > Java Application): com.opendart.oop.TestAraba

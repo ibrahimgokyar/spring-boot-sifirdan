@@ -1,0 +1,2 @@
+Bolum 22 - ArrayList'e giris
+Calistir: com.opendart.oop.collections.ArrayListTest (derlerken "unchecked" uyarisi normaldir)

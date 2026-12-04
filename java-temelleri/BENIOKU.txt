@@ -1,0 +1,17 @@
+Sifirdan Java - ders kaynak kodlari
+==================================
+
+Her bolumNN klasoru, o dersin sonundaki proje durumudur (src altinda paketler).
+Eclipse: File > New > Java Project olusturun, bolumNN\src icerigini projenin src klasorune kopyalayin.
+
+Kod, ders videolarindaki ekran karelerinden ve anlatimdan derlendi.
+"EK:" yorumlu kisimlar videoda yazilisi gosterilmeyen ama ekranda kullanilan ya da derleme icin gereken kisimlardir:
+  - Araba / TestAraba (Ders 4): kursa alinmayan onceki derste yazildi, ekrandan alindi.
+  - uyu(String, String), yasHesapla, cikar / carp / bol (Ders 5-6): kursa alinmayan bir arada yazildi, ekrandan alindi.
+  - Baba, Cocuk, AkilliCocuk, adSoyadGoster (Ders 9): Ders 7 alistirmasinin cozumu, ekranda kullaniliyor.
+  - Baba'nin uc arayuzu birden uygulamasi (Ders 10): konsol ciktisina gore yazildi.
+  - Dizi parametreli topla (Ders 13), RandevuKayitTest'in Ders 17 hali, Math.max satiri (Ders 24).
+Turkce karakterler, Windows'ta kodlama sorunu cikmasin diye metinlerde sadelestirildi (Dunya, Gokyar gibi).
+Videoda Ders 2'de erisim belirleyiciler arasinda "finally" de sayiliyor; dogrusu kodda yorum olarak yazildi.
+
+Derleme kontrolu (19.11.2026, JDK 22, javac): 25 klasorun hepsi hatasiz derlendi; her klasordeki main siniflari calistirildi ve hata vermedi.

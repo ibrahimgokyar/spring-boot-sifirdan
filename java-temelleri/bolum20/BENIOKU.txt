@@ -1,0 +1,2 @@
+Bolum 20 - Dizideki sayilari toplamak
+Calistir: com.opendart.oop.arrays.TestArray (beklenen: Sayilarin toplami : 286)

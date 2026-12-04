@@ -1,0 +1,2 @@
+Bolum 21 - Nesne dizisi (abstract sinif tipinde dizi)
+Calistir: com.opendart.oop.arrays.TestArray (beklenen: 925000.0 TL)

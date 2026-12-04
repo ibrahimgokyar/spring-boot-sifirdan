@@ -1,0 +1,2 @@
+Bolum 23 - ArrayList metotlari
+Calistir: com.opendart.oop.collections.ArrayListTest (beklenen: 8 eleman, sonra 7 eleman)

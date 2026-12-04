@@ -1,0 +1,4 @@
+Bolum 24 - static
+Insan.boy (static degisken) ve static uyu metodu; Integer.valueOf ve String.valueOf.
+Not: Math ornegi videoda kaynak kodda inceleniyor; Test'teki Math.max satiri "EK"tir.
+Calistir: com.opendart.oop.Test ve com.opendart.oop.collections.ArrayListTest

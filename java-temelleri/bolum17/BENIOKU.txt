@@ -1,0 +1,2 @@
+Bolum 17 - Composition ile randevu ekrani
+Calistir: com.opendart.oop.constructors.RandevuKayitTest

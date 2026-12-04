@@ -1,0 +1,3 @@
+Bolum 01 - Soyutlama ve ilk paket/sinif
+Videoda: com.opendart.oop paketi ve bos Insan sinifi olusturuluyor.
+Calistirilacak bir main metodu henuz yok.

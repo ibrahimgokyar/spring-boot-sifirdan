@@ -1,0 +1,3 @@
+Bolum 19 - for dongusu ve diziler
+Not: 1'den 10'a ve ic ice dongu ornekleri videoda Test sinifinda yaziliyor; burada TestArray icinde toplandi.
+Calistir: com.opendart.oop.arrays.TestArray

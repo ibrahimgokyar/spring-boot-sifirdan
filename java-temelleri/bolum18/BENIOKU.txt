@@ -1,0 +1,3 @@
+Bolum 18 - Composition'i debug ile izlemek
+Videoda YeniInsan sinifinin yerini Musteri aliyor; Goz sinifina retina, yukseklik ve genislik eklendi.
+Calistir: com.opendart.oop.constructors.RandevuKayitTest (Kafa satirina breakpoint koyun)
