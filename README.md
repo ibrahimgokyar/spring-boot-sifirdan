@@ -4,7 +4,7 @@ Opendart Akademi canlı Java + Spring Boot eğitiminin YouTube'daki ders videola
 Eğitmen: İbrahim Gökyar
 
 - YouTube oynatma listesi (Java'dan Spring Boot'a: Sıfırdan Backend): https://www.youtube.com/playlist?list=PLNSLFAwuvZdY
-- Tam kurs videosu (tek parça): (yayına girince eklenecek)
+- Tam kurs videosu (tek parça): https://www.youtube.com/watch?v=ElrkGEL06nU
 - Canlı eğitim: https://www.opendart.com/egitimler/Java/java-spring-boot-egitimi
 - YouTube kanalı: https://www.youtube.com/@opendart (İngilizce: https://www.youtube.com/@opendartacademy)
 
